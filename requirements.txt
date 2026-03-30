@@ -1,0 +1,5 @@
+fastapi           # Web framework for building APIs
+uvicorn[standard] # ASGI server that runs the FastAPI app
+supabase          # Python client for Supabase (database + auth)
+python-dotenv     # Loads .env file into environment variables
+pydantic[email]   # Data validation (v2 is installed by default with FastAPI)
